@@ -13,10 +13,12 @@ live.bilibili.com##div.left-entry__item.v-popover-wrap:nth-of-type(8) > .left-en
 live.bilibili.com##div.left-entry__item.v-popover-wrap:nth-of-type(6) > .left-entry__item-trigger
 live.bilibili.com##.game-entry-popover-wrap.v-popover-wrap > .left-entry__item-trigger
 live.bilibili.com##.gift-left-part.ecommerce-entry
-
 live.bilibili.com##.item-icon-electronDownload.item-icon
 live.bilibili.com##a.nav-title:nth-of-type(4)
 live.bilibili.com##a.nav-title:nth-of-type(6)
+live.bilibili.com##.bui-modal
+live.bilibili.com##.game-entry-text
+
 www.bilibili.com##.bili-header__channel
 www.bilibili.com##.reply-notice
 www.bilibili.com##.download-client-trigger.download-entry
@@ -43,7 +45,6 @@ www.bilibili.com##.bpx-player-ctrl-playbackrate
 t.bilibili.com##.right
 www.bilibili.com##.bpx-player-ctrl-wide.bpx-player-ctrl-btn
 www.bilibili.com##.bpx-player-ctrl-pip.bpx-player-ctrl-btn
-
 www.bilibili.com##div.action-button
 bilibili.com##div.pointer.f-left.p-relative.h-100.shortcut-item:nth-of-type(3)
 bilibili.com##div.pointer.f-left.p-relative.h-100.shortcut-item:nth-of-type(4)
@@ -93,9 +94,7 @@ search.bilibili.com##.p_absolute.flex_col_end.side-buttons
 www.bilibili.com##.bili-danmaku-x-show.bili-danmaku-x-vote
 www.bilibili.com##.right-bottom-banner.ad-floor-exp.ad-report
 www.bilibili.com##.bili-danmaku-x-show.bili-danmaku-x-guide.bili-danmaku-x-guide-all.bili-danmaku-x-follow-to-electric
-www.bilibili.com##li.v-popover-wrap > .v-popover-wrap > .default-entry
-
-! 2026年9月29日 https://www.bilibili.com
+bilibili.com##li.v-popover-wrap > .v-popover-wrap > .default-entry
 bilibili.com##div.left-entry__item.v-popover-wrap:nth-of-type(8)
 bilibili.com##div.left-entry__item.v-popover-wrap:nth-of-type(7)
 bilibili.com##div.left-entry__item.v-popover-wrap:nth-of-type(6)
@@ -106,5 +105,6 @@ bilibili.com##.home-page-panel-entry.left-entry__item.v-popover-wrap > .left-ent
 bilibili.com##.right-entry__item.vip-entry
 bilibili.com##div.right-entry__item:nth-of-type(7)
 bilibili.com##.upload-entry__trigger
-www.bilibili.com##.bili-header--large.bili-header
 www.bilibili.com##.video-resource-list
+www.bilibili.com##.bili-header__channel
+www.bilibili.com##.bili-header__banner
