@@ -1,6 +1,9 @@
 bilibili-ublock规则 
 https://raw.githubusercontent.com/pika-99/bilibili-ublock/refs/heads/main/bilibili_ublock_adguard.txt
 
+<img width="1427" height="945" alt="1" src="https://github.com/user-attachments/assets/b18dc4d3-df3b-4f16-8bc6-b7ec98288f85" />
+<img width="1430" height="945" alt="2" src="https://github.com/user-attachments/assets/0b7f3edd-ac6d-4fa7-9b7a-24ccaa16878c" />
+<img width="1425" height="512" alt="3" src="https://github.com/user-attachments/assets/41d58cf9-0dfb-44d0-859f-4a80a6bb85d9" />
 搭配下面脚本食用:
 1. 首页 https://greasyfork.org/zh-CN/scripts/443530-bilibili-gate
 设置-常规设置-固定Tab栏(关闭)
