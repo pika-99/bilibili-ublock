@@ -1,4 +1,6 @@
-bilibili-ublock规则
+bilibili-ublock规则 
+https://raw.githubusercontent.com/pika-99/bilibili-ublock/refs/heads/main/bilibili_ublock_adguard.txt
+
 搭配下面脚本食用:
 1. 首页 https://greasyfork.org/zh-CN/scripts/443530-bilibili-gate
 设置-常规设置-固定Tab栏(关闭)
